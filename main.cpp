@@ -1,8 +1,5 @@
-#include <iostream>
-#include <string>
-using namespace std;
+//
+// Created by Егор on 15.10.2025.
+//
 
-int main() {
-    cout << "hello world!" << endl;
-    return 0;
-}
+#include "main.h"
