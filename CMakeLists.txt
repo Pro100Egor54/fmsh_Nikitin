@@ -5,5 +5,5 @@ set(CMAKE_CXX_STANDARD 14)
 
 add_executable(fmsh_Nikitin
         main.cpp
-        Task_B.cpp
-        Task_B.h)
+        lesson1.cpp
+        lesson1.h)
